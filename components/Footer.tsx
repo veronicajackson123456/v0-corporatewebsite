@@ -113,7 +113,7 @@ export default function Footer() {
             </span>
             <span className="hidden sm:inline text-white/60">|</span>
             <span className="uppercase tracking-wide">
-              ADVERTISING / SPONSORSHIP: <span className="font-semibold">HMCFO LTD</span>
+              ADVERTISING / SPONSORSHIP: <span className="font-semibold">CS SERVICES LTD</span>
             </span>
           </div>
 

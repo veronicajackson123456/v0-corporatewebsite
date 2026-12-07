@@ -276,8 +276,7 @@ export default function FilmPortfolioPage() {
             <div className="flex flex-wrap gap-2 text-white">
               <p className="text-sm md:text-base font-semibold">
                 For Sponsorship, Investment or Advertising opportunities, please contact{" "}
-                <a href="mailto:info@hmcfo.cc" className="underline hover:text-orange-200 transition-colors">info@hmcfo.cc</a>
-                {" "}(<a href="https://www.hmcfo.cc" target="_blank" rel="noopener noreferrer" className="underline hover:text-orange-200 transition-colors">www.hmcfo.cc</a>)
+                <a href="mailto:info@cnbc.cc" className="underline hover:text-orange-200 transition-colors">info@cnbc.cc</a>
               </p>
             </div>
           </div>
@@ -409,16 +408,14 @@ export default function FilmPortfolioPage() {
               For advertising, sponsorship or investment opportunities
             </p>
             <p className="text-white text-base md:text-lg leading-relaxed">
-              please contact our official agents
+              our official agency is
             </p>
-            <p className="text-white font-bold text-xl md:text-2xl mt-2">HMCFO Ltd</p>
+            <p className="text-white font-bold text-xl md:text-2xl mt-2">CS SERVICES LTD</p>
             <a
-              href="https://www.hmcfo.cc"
-              target="_blank"
-              rel="noopener noreferrer"
+              href="mailto:info@cnbc.cc"
               className="inline-block text-white hover:text-orange-200 transition-colors text-base md:text-lg underline decoration-2 underline-offset-4"
             >
-              www.hmcfo.cc
+              info@cnbc.cc
             </a>
           </div>
         </div>
